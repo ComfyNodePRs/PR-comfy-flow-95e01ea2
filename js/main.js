@@ -178,7 +178,7 @@ const handlers = {
 };
 
 app.registerExtension({
-  name: "stage_controller",
+  name: "comfy_flow_stage_controller",
   beforeRegisterNodeDef(nodeType, nodeData) {
     const handler = handlers[nodeData.name];
     if (!handler) return;
